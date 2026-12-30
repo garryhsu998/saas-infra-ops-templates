@@ -1,0 +1,35 @@
+# Local / Cloud GPU Ollama + Open WebUI stack with Q8_0 KV Cache quantization
+# Exact VRAM & KV-Cache Calculator: https://inframath.com/llm-vram-calculator
+services:
+  ollama:
+    image: ollama/ollama:latest
+    restart: unless-stopped
+    environment:
+      OLLAMA_FLASH_ATTENTION: "1"
+      OLLAMA_KV_CACHE_TYPE: "q8_0"
+      OLLAMA_NUM_PARALLEL: "2"
+    volumes:
+      - ollama_models:/root/.ollama
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+
+  open-webui:
+    image: ghcr.io/open-webui/open-webui:main
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:3000:8080"
+    environment:
+      OLLAMA_BASE_URL: "http://ollama:11434"
+    depends_on:
+      - ollama
+    volumes:
+      - openwebui_data:/app/backend/data
+
+volumes:
+  ollama_models:
+  openwebui_data:

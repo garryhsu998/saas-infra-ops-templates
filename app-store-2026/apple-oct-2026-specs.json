@@ -1,0 +1,45 @@
+{
+  "spec_version": "Apple App Store Promotional Artwork (Oct 2026)",
+  "visual_checker": "https://inframath.com/app-store-asset-checker",
+  "formats": [
+    {
+      "id": "product_page_header_21_9",
+      "name": "Product Page Header (21:9)",
+      "width": 3840,
+      "height": 1646,
+      "safe_zone_pct": {
+        "top": 12,
+        "bottom": 18,
+        "left": 8,
+        "right": 8
+      },
+      "notes": "Keep headline, logo, and focal UI clear of bottom App Store overlay gradient."
+    },
+    {
+      "id": "universal_static_master_16_9",
+      "name": "Universal Static Master (16:9)",
+      "width": 5244,
+      "height": 2950,
+      "safe_zone_pct": {
+        "top": 10,
+        "bottom": 14,
+        "left": 10,
+        "right": 10
+      },
+      "notes": "Master artwork cropped across App Store editorial placements."
+    },
+    {
+      "id": "search_card_3_2",
+      "name": "Search Results Card (3:2)",
+      "width": 2400,
+      "height": 1600,
+      "safe_zone_pct": {
+        "top": 10,
+        "bottom": 15,
+        "left": 8,
+        "right": 8
+      },
+      "notes": "Avoid tiny micro-copy near corners; verify mobile thumbnail readability."
+    }
+  ]
+}

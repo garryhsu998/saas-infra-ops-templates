@@ -1,0 +1,4 @@
+Provider,Model,Headline_Rate,Fixed_Fee_USD,Intl_Card_Extra_Pct,FX_Conversion_Pct,Global_VAT_GST_Handled
+Stripe,Payment Processor,2.90,0.30,1.50,1.00,No (Stripe Tax +0.5% extra)
+Paddle,Merchant of Record,5.00,0.50,0.00,0.00,Yes (Included)
+Lemon Squeezy,Merchant of Record,5.00,0.50,1.50,0.00,Yes (Included)
