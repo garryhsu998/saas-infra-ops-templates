@@ -33,5 +33,9 @@ Or preview interactive safe-area overlays & export a proof PNG locally: **[infra
 ## Related Open-Source Repositories
 - **25-Game Server Configs & Firewall Scripts**: [github.com/garryhsu998/game-server-configs](https://github.com/garryhsu998/game-server-configs) ([gamerwin.cloud](https://gamerwin.cloud))
 
+## Published Engineering & Cost Guides
+
+- **[Gamma AI vs PowerPoint & Canva (2026): B2B Pitch Deck Speed & Seat Cost Test](https://saassizing.com/guides/gamma-ai-vs-powerpoint-deck-workflow)** — 2026 benchmark comparing Gamma AI against Microsoft PowerPoint Copilot and Canva Pro for startup pitch decks, client proposals, and B2B sales collateral—time-to-deck and seat economics. ([Free Interactive Tool](https://saassizing.com/saas-stack-budget-calculator))
+
 ## License
 MIT — free to fork, modify, and use in commercial client projects.
