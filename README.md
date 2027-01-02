@@ -30,8 +30,10 @@ python3 app-store-2026/check_assets.py --spec app-store-2026/apple-oct-2026-spec
 ```
 Or preview interactive safe-area overlays & export a proof PNG locally: **[inframath.com/app-store-asset-checker](https://inframath.com/app-store-asset-checker)**
 
-## Related Open-Source Repositories
+## Related Open-Source Repositories & Benchmark Datasets
+- **Open Benchmark Datasets (2026–2027 CSV & JSON)**: [github.com/garryhsu998/open-benchmark-datasets](https://github.com/garryhsu998/open-benchmark-datasets) — machine-readable benchmarks for Cloud GPU $/hr, SaaS Payment/MoR fees, Game Server RAM, and LiFePO4 Power Station AC efficiency.
 - **25-Game Server Configs & Firewall Scripts**: [github.com/garryhsu998/game-server-configs](https://github.com/garryhsu998/game-server-configs) ([gamerwin.cloud](https://gamerwin.cloud))
+- **Interactive Calculators**: [SaaS Payment & MoR Fee Calculator](https://saassizing.com/payment-fee-calculator) · [LLM VRAM Calculator](https://inframath.com/llm-vram-calculator)
 
 ## Published Engineering & Cost Guides
 
